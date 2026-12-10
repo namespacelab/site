@@ -42,3 +42,6 @@
 - [Why your business should move from SaaS to GaaS](https://namespacelab.com/blog/saas-to-gaas): What GaaS means, how it differs from SaaS, what work suits it, the risks, and a step-by-step way to start.
 - [What is GaaS?](https://namespacelab.com/blog/what-is-gaas/): In this guide, GaaS means Generative and Agentic AI as a Service — drafts, answers and agreed actions with human approval.
 - [Blog](https://namespacelab.com/blog/): Plain-word guides on custom software, CRM, Salesforce, AI automation, AIOps and GaaS for teams deciding what to build next.
+- [Custom CRM vs Salesforce: Which Fits?](https://namespacelab.com/blog/custom-crm-vs-salesforce/): Custom CRM or Salesforce? How a small team can choose: when a CRM built around your process fits, and when Salesforce with custom development makes more sense.
+- [What AI Automation Can and Can't Do](https://namespacelab.com/blog/what-ai-automation-can-and-cant-do/): What AI automation can do for a small business, what it can't do safely, and how to pick one repeat job to start with, with a person checking what matters.
+- [Before You Build an MVP: 5 Questions](https://namespacelab.com/blog/before-you-build-an-mvp/): Five plain questions to answer before you build an MVP: the problem, the smallest useful version, web or mobile, what success means, and who looks after it.
